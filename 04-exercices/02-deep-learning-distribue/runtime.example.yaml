@@ -1,0 +1,16 @@
+---
+# Runtime env pour l'entraînement distribué (train.py).
+# Copiez ce fichier en `runtime.yaml` (gitignoré) et remplissez vos identifiants.
+working_dir: "./"
+pip:
+  - ray[train]
+  - torch
+  - boto3
+  - requests>=2.31.0,<3
+  - torchvision
+  - s3fs
+env_vars:
+  AWS_ACCESS_KEY_ID: "<AWS_ACCESS_KEY_ID>"
+  AWS_SECRET_ACCESS_KEY: "<AWS_SECRET_ACCESS_KEY>"
+  # Bucket où Ray Train persiste checkpoints & résultats (lu par train.py)
+  RAY_STORAGE_PATH: "s3://<votre-bucket>/ray_persistent_storage/"

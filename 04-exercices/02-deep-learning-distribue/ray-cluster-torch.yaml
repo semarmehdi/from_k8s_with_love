@@ -1,0 +1,30 @@
+image:
+  repository: mehdisemar2/ray-torch
+  tag: "arm64-fixed"
+  pullPolicy: IfNotPresent
+
+head:
+  enableInTreeAutoscaling: true
+
+  resources:
+    requests:
+      cpu: "5"
+      memory: "6Gi"
+    limits:
+      cpu: "5"
+      memory: "6Gi"
+
+  extraEnv:
+    - name: RAY_memory_usage_threshold
+      value: "0.99"
+
+worker:
+  replicas: 2
+
+  resources:
+    requests:
+      cpu: "1"
+      memory: "3Gi"
+    limits:
+      cpu: "1"
+      memory: "3Gi"

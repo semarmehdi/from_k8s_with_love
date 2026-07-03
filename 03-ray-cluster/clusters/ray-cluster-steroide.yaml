@@ -1,0 +1,25 @@
+head:
+  enableInTreeAutoscaling: true
+
+  # extraEnv:
+  #   - name: RAY_memory_usage_threshold
+  #     value: "0.99"
+
+  resources:
+    requests:
+      cpu: "5"
+      memory: "8Gi"
+    limits:
+      cpu: "5"
+      memory: "8Gi"
+
+worker:
+  replicas: 1
+
+  resources:
+    requests:
+      cpu: "1"
+      memory: "1Gi"
+    limits:
+      cpu: "1"
+      memory: "1Gi"

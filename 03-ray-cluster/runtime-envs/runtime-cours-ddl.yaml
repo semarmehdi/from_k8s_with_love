@@ -1,0 +1,7 @@
+---
+working_dir: "./"
+pip:
+  - "ray[train]==2.36"
+  - torch
+  - torchvision
+  - numpy

@@ -1,0 +1,13 @@
+---
+working_dir: "./"
+pip:
+  - ray[train]
+  - torch
+  - boto3
+  - requests>=2.31.0,<3
+  - torchvision
+  - s3fs
+  - optuna
+env_vars:
+  AWS_ACCESS_KEY_ID: ""
+  AWS_SECRET_ACCESS_KEY: ""

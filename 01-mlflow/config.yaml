@@ -1,0 +1,6 @@
+global:
+  postgresql:
+    auth:
+      username: "mehdi"
+      password: "rocket"
+      database: "mehdidb"
